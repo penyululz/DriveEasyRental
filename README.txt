@@ -2,9 +2,11 @@ DriveEasy Vehicle Rental Management System
 OOP Assignment 2 (CCS20704 / DCS20504 / CCS23803)
 ==================================================
 
+GitHub: https://github.com/penyululz/DriveEasyRental
+
 Requirements: Java JDK 11 or newer (javac and java on PATH).
 
-FILES
+FILES  (in the eKlas zip the .java files are in src/; on GitHub they are in the top folder)
   src/Rentable.java           interface - common method signatures (polymorphism)
   src/Vehicle.java            base class - constructor, private attributes, getters/setters
   src/Car.java                derived class 1
@@ -22,7 +24,8 @@ HOW TO RUN (Windows)
   Double-click run_demo.bat    -> compiles, runs the scripted demo, saves sample_output.txt
 
 HOW TO RUN (any OS, from this folder)
-  javac -d out src/*.java
+  javac -d out src/*.java        (zip layout)
+  javac -d out *.java            (GitHub layout)
   java -cp out VehicleRentalApp
   java -cp out VehicleRentalApp --echo < demo_input.txt
 
