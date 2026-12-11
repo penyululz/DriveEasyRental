@@ -1,0 +1,269 @@
+==============================================
+   DRIVEEASY VEHICLE RENTAL MANAGEMENT SYSTEM  
+==============================================
+Loaded 7 vehicles and 3 customers.
+
+--- PART A: Base class, getters, setters & encapsulation ---
+Created with constructor : G001 Proton Saga (Vehicle)
+getBrand() / getYear()   : Proton / 2019  (age 7 years)
+After setDailyRate(110) and setModel("Saga MC2"): Saga MC2 @ RM 110.00/day
+setDailyRate(-50.0) rejected -> Daily rate must be greater than zero.
+setDailyRate(0.0) rejected -> Daily rate must be greater than zero.
+setYear(2035) rejected      -> Year must be between 2000 and 2026.
+Rate is still RM 110.00 - the object was never put in an invalid state.
+
+--- PART B: Polymorphism through the Rentable interface (7 days) ---
+  Vehicle     calculateRentalCost(7) = RM  630.00
+  Car         calculateRentalCost(7) = RM  724.50
+  Motorcycle  calculateRentalCost(7) = RM  635.00
+  Van         calculateRentalCost(7) = RM 1240.00
+
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 1
+  [Car] C001 - Perodua Myvi (2023)
+     Daily rate : RM 120.00   Status: Available
+     Seats      : 5   Fuel: Petrol
+  [Car] C002 - Toyota Innova (2022)
+     Daily rate : RM 220.00   Status: Available
+     Seats      : 8   Fuel: Diesel   (Family friendly)
+  [Car] C003 - BYD Atto 3 (2025)
+     Daily rate : RM 250.00   Status: Available
+     Seats      : 5   Fuel: Electric
+  [Motorcycle] M001 - Honda RS150R (2024)
+     Daily rate : RM 45.00   Status: Available
+     Engine     : 150cc   Licence: B2   Helmet: Yes
+  [Motorcycle] M002 - Kawasaki Ninja 650 (2023)
+     Daily rate : RM 180.00   Status: Available
+     Engine     : 649cc   Licence: B   Helmet: No
+  [Van] V001 - Toyota Hiace (2021)
+     Daily rate : RM 300.00   Status: Available
+     Cargo      : 1200 kg   Driver: Included
+  [Van] V002 - Nissan NV200 (2020)
+     Daily rate : RM 200.00   Status: Available
+     Cargo      : 700 kg   Driver: Self-drive
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU03
+Vehicle ID : C001
+Days (1-30): 3
+  ! Kumar Selvam does not hold the right licence for Car.
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU02
+Vehicle ID : M002
+Days (1-30): 2
+  ! Daniel Lim does not hold the right licence for Motorcycle.
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU01
+Vehicle ID : C002
+Days (1-30): 5
+  Rental R1001 created.
+  ---------------- RECEIPT R1001 ----------------
+  Customer : Aisyah Rahman (Standard member)
+  Vehicle  : C002 Toyota Innova (Car)
+  Days     : 5
+  Base cost: RM  1265.00
+  Tax (6%) : RM    75.90
+  TOTAL    : RM  1340.90   [ACTIVE]
+  ---------------------------------------------
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU02
+Vehicle ID : C002
+Days (1-30): 2
+  ! C002 Toyota Innova (Car) is already rented.
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU02
+Vehicle ID : M001
+Days (1-30): 3
+  Rental R1002 created.
+  ---------------- RECEIPT R1002 ----------------
+  Customer : Daniel Lim (Standard member)
+  Vehicle  : M001 Honda RS150R (Motorcycle)
+  Days     : 3
+  Base cost: RM   150.00
+  Tax (6%) : RM     9.00
+  TOTAL    : RM   159.00   [ACTIVE]
+  ---------------------------------------------
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 2
+  [Car] C001 - Perodua Myvi (2023)
+     Daily rate : RM 120.00   Status: Available
+     Seats      : 5   Fuel: Petrol
+  [Car] C003 - BYD Atto 3 (2025)
+     Daily rate : RM 250.00   Status: Available
+     Seats      : 5   Fuel: Electric
+  [Motorcycle] M002 - Kawasaki Ninja 650 (2023)
+     Daily rate : RM 180.00   Status: Available
+     Engine     : 649cc   Licence: B   Helmet: No
+  [Van] V001 - Toyota Hiace (2021)
+     Daily rate : RM 300.00   Status: Available
+     Cargo      : 1200 kg   Driver: Included
+  [Van] V002 - Nissan NV200 (2020)
+     Daily rate : RM 200.00   Status: Available
+     Cargo      : 700 kg   Driver: Self-drive
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: abc
+  'abc' is not a number. Try again.
+Choose an option: 6
+Quote for how many days? 7
+  Vehicle                  Type           Cost (RM)
+  Perodua Myvi             Car               756.00
+  Toyota Innova            Car              1593.90
+  BYD Atto 3               Car              1505.00
+  Honda RS150R             Motorcycle        305.00
+  Kawasaki Ninja 650       Motorcycle       1080.00
+  Toyota Hiace             Van              2500.00
+  Nissan NV200             Van              1310.00
+  => Cheapest for 7 day(s): M001 Honda RS150R (Motorcycle) at RM 305.00
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 5
+Rental ID  : R1001
+Actual days kept: 7
+  ---------------- RECEIPT R1001 ----------------
+  Customer : Aisyah Rahman (Standard member)
+  Vehicle  : C002 Toyota Innova (Car)
+  Days     : 5
+  Base cost: RM  1265.00
+  Tax (6%) : RM    75.90
+  Late fee : RM   660.00
+  TOTAL    : RM  2000.90   [CLOSED]
+  ---------------------------------------------
+  Aisyah Rahman now has 200 loyalty points.
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 4
+Customer ID: CU01
+Vehicle ID : C003
+Days (1-30): 2
+  Rental R1003 created.
+  ---------------- RECEIPT R1003 ----------------
+  Customer : Aisyah Rahman (Gold member)
+  Vehicle  : C003 BYD Atto 3 (Car)
+  Days     : 2
+  Base cost: RM   480.00
+  Discount : RM    48.00-
+  Tax (6%) : RM    25.92
+  TOTAL    : RM   457.92   [ACTIVE]
+  ---------------------------------------------
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 5
+Rental ID  : R1009
+Actual days kept: 2
+  ! No active rental with ID R1009.
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 7
+  ===== DriveEasy Shah Alam - Business Report =====
+  Cars        : 3
+  Motorcycles : 2
+  Vans        : 2
+  Fleet size  : 7   Currently rented: 2 (29% utilisation)
+  Rentals     : 3 total, 2 active
+  Revenue     : RM 2000.90
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 8
+Load weight in kg: 900
+  V001 Toyota Hiace (Van) capacity  1200 kg -> OK
+  V002 Nissan NV200 (Van) capacity   700 kg -> too heavy
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 3
+  CU01 - Aisyah Rahman  IC: ******-**-1234  Tel: 012-3456789
+     Licences: D   Points: 200 (Gold)
+  CU02 - Daniel Lim  IC: ******-**-5678  Tel: 017-2223344
+     Licences: D, B2   Points: 0 (Standard)
+  CU03 - Kumar Selvam  IC: ******-**-4321  Tel: 019-8765432
+     Licences: B2   Points: 0 (Standard)
+
+----------------- MAIN MENU -----------------
+ 1. View all vehicles        2. View available vehicles
+ 3. View customers           4. Rent a vehicle
+ 5. Return a vehicle         6. Compare rental prices
+ 7. Business report          8. Check van cargo fit
+ 0. Exit
+Choose an option: 0
+Thank you for using DriveEasy. Goodbye!
